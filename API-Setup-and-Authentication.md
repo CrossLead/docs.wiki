@@ -55,11 +55,12 @@ Cache-Control: no-cache
 
 Where `HTTP_BASIC_AUTH_HEADER` is [an http-basic authentication](https://en.wikipedia.org/wiki/Basic_access_authentication) formatted header containing your Client ID (as the username) and Client Secret (as the password) values.
 
-For example, if you are developing in JavaScript, you could do the following:
+For example, if you are developing in NodeJS, you could do the following:
 ```js
 var clientId = '5902c212874fe43c433b134a'; // Replace with your client id
 var clientSecret = '963095c8-4f14-4dd8-bf25-0ed16890f223'; // Replace with your client secret
-var header = 'Authorization: Basic ' + new Buffer(clientId + ':' + clientSecret).toString('base64');
+var buff = + new Buffer(clientId + ':' + clientSecret);
+var header = 'Authorization: Basic ' + buff.toString('base64');
 ```
 **Alternatively**, you can use an OAuth client library to construct and send the access token request for you. You can find a sample listing of open-source libraries at: https://oauth.net/code/#client-libraries
 
