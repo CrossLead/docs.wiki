@@ -57,9 +57,15 @@ Where `HTTP_BASIC_AUTH_HEADER` is [an http-basic authentication](https://en.wiki
 
 For example, if you are developing in NodeJS, you could do the following:
 ```js
-var clientId = '5902c212874fe43c433b134a'; // Replace with your client id
-var clientSecret = '963095c8-4f14-4dd8-bf25-0ed16890f223'; // Replace with your client secret
+// Replace with your client id
+var clientId = '5902c212874fe43c433b134a';
+
+// Replace with your client secret
+var clientSecret = '963095c8-4f14-4dd8-bf25-0ed16890f223';
+
 var buff = + new Buffer(clientId + ':' + clientSecret);
+
+// encode the string in base64
 var header = 'Authorization: Basic ' + buff.toString('base64');
 ```
 **Alternatively**, you can use an OAuth client library to construct and send the access token request for you. You can find a sample listing of open-source libraries at: https://oauth.net/code/#client-libraries
