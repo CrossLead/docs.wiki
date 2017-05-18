@@ -63,7 +63,7 @@ var clientId = '5902c212874fe43c433b134a';
 // Replace with your client secret
 var clientSecret = '963095c8-4f14-4dd8-bf25-0ed16890f223';
 
-var buff = + new Buffer(clientId + ':' + clientSecret);
+var buff = new Buffer(clientId + ':' + clientSecret);
 
 // encode the string in base64
 var header = 'Authorization: Basic ' + buff.toString('base64');
