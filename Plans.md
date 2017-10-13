@@ -20,7 +20,5 @@ Tasks can be in various states as indicated by `taskStatus` -- i.e. whether it i
 
 
 ## Events
-* `planType: 'TASKS', taskType: 'EVENT'`
-
-Events are identified by having their `planType` set to `TASK` and their `taskType` set to `EVENT`.  Events are used to represent things like imported calendar events and meetings.
+Please see the [Streaming Calendar Events API](Calendar-Events) endpoint documentation.
 
