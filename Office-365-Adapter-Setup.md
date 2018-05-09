@@ -75,7 +75,7 @@ PS C:\tmp> echo $keyid
   - Read user calendars
 - Confirm by clicking "Select" and then "Done"
 - Click "Manifest"
-- Change the `keyCredentials` line to the following using some values you noted earlier:
+- Change the `keyCredentials` line to the following using some values you noted earlier (e.g. substitute the value of `CERT_THUMBPRINT`, `CERT_KEYID`, and `CERT_VALUE` with the longer values from before):
 ```json
 "keyCredentials": [{
   "customKeyIdentifier": "CERT_THUMBPRINT",
@@ -89,7 +89,7 @@ PS C:\tmp> echo $keyid
 
 ## 3. Grant consent to the Office 365 application
 - Modify the following URL with values of `APP_ID` and `PORT` that you recorded earlier:
-  - https://login.microsoftonline.com/common/oauth2/authorize?client_id={APP_ID}&response_type=code&redirect_uri=https%3A%2F%2F127.0.0.1:{PORT}%2F&response_mode=query&resource=https%3A%2F%2Foutlook.office365.com%2F&state=12345
+  - https://<span></span>login.microsoftonline.com/common/oauth2/authorize?client_id= `{APP_ID}` &response_type=code&redirect_uri=https%3A%2F%2F127.0.0.1: `{PORT}` %2F&response_mode=query&resource=https%3A%2F%2Foutlook.office365.com%2F&state=12345
   - An example filled in URL: https://login.microsoftonline.com/common/oauth2/authorize?client_id=83e150f4-a394-49fe-9804-819b55c0f1b7&response_type=code&redirect_uri=https%3A%2F%2F127.0.0.1:8888%2F&response_mode=query&resource=https%3A%2F%2Foutlook.office365.com%2F&state=12345
 - Navigate to the URL in your browser
   - If you are prompted to give permissions, do so
