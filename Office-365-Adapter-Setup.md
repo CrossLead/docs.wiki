@@ -65,7 +65,7 @@ PS C:\tmp> echo $keyid
   - Name: `CrossLead Office 365 integration` (or something similar of your choice)
   - Application type: `Web app / API` (should be selected by default)
   - Sign-on URL: `https://127.0.0.1:8889/`
-    - For every CrossLead app you add to your Office 365 setup, you may need to decrement the port number. If you have one configuration with 8889, you may need to make the next app configuration use 8888.  This port number would be substituted for every 8889 in the instructions below if necessary and will be referenced as `PORT`.
+    - For every CrossLead app you add to your Office 365 setup, you will need to enter a different port number. If you have one configuration with 8889, you may need to make the next app configuration use 8888.  This port number would be substituted for every 8889 in the instructions below if necessary and will be referenced as `PORT`.
 - Record the "Application ID" value. We will refer to this value as `APP_ID` in a future step.
 - Click "Settings", "Required Permissions", "+ Add", "Select an API"
 - Select "Office 365 Exchange Online (Microsoft.Exchange)"
