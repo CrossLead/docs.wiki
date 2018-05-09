@@ -54,6 +54,11 @@ PS C:\tmp> echo $keyid
 
 ## 2. Create an Office 365 application
 - Login to the Azure Active Directory admin center at https://aad.portal.azure.com
+- Click "All services" in the left nav
+- Click "Azure Active Directory" in the flyout menu
+- Click "Properties" under the "Manage" section
+- Record the long identifier listed under "Directory ID" in the example above). We will refer to this value as `TENANT_ID` in a step below
+  - Example reference value: `1df75e2f-cc92-4387-b13e-3b768e05501a`
 - Select your directory
   - Click "All services" in the left nav
   - Click "Azure Active Active Directory" in the flyout menu
@@ -64,9 +69,8 @@ PS C:\tmp> echo $keyid
   - Name: `CrossLead Office 365 integration` (or something similar of your choice)
   - Application type: `Web app / API` (should be selected by default)
   - Sign-on URL: `https://127.0.0.1:8889/`
-    - For every CrossLead app you add to your Office 365 setup, you may need to decrement the port number. If you have one configuration with 8889, you may need to make the next app configuration use 8888.  This port number would be substituted for every 8889 in the instructions below if necessary.
+    - For every CrossLead app you add to your Office 365 setup, you may need to decrement the port number. If you have one configuration with 8889, you may need to make the next app configuration use 8888.  This port number would be substituted for every 8889 in the instructions below if necessary and will be referenced as `PORT`.
 - Record the "Application ID" value. We will refer to this value as `APP_ID` in a future step.
-- Record the "Object ID" value. We will refer to this value as `OBJECT_ID` in a future step.
 - Click "Settings", "Required Permissions", "+ Add", "Select an API"
 - Select "Office 365 Exchange Online (Microsoft.Exchange)"
 - Under "Application Permissions", check the following:
@@ -88,3 +92,30 @@ PS C:\tmp> echo $keyid
 - Click "Save"
 
 ## 3. Grant consent to the Office 365 application
+- Modify the following URL with values of `APP_ID` and `PORT` that you recorded earlier:
+  - https://login.microsoftonline.com/common/oauth2/authorize?client_id={APP_ID}&response_type=code&redirect_uri=https%3A%2F%2F127.0.0.1:{PORT}%2F&response_mode=query&resource=https%3A%2F%2Foutlook.office365.com%2F&state=12345
+  - An example filled in URL: https://login.microsoftonline.com/common/oauth2/authorize?client_id=83e150f4-a394-49fe-9804-819b55c0f1b7&response_type=code&redirect_uri=https%3A%2F%2F127.0.0.1:8888%2F&response_mode=query&resource=https%3A%2F%2Foutlook.office365.com%2F&state=12345
+- Navigate to the URL in your browser
+  - If you are prompted to give permissions, do so
+- You should be redirected to a blank or error page with the same URL you entered for "Sign-on URL" above
+  - This is because our integration does not have a User Interface as it only consists of server-to-server communication
+  - Arriving at this page confirms that you have properly granted consent to the Office 365 integration
+
+## 4. Setup integration in CrossLead
+- Login to CrossLead
+- In the main top nav, expand "More", expand "Admin", and select "Admin Adapters"
+  - If you do not see any of these entries, contact support@crosslead.com to grant your account administrative permissions
+- Click "+ Add Adapter"
+- Select "Office 365 Calendar"
+- Fill in the fields as follows:
+  - Email: The email address of your Office 365 admin account
+  - Client ID: The value of `APP_ID` you recorded earlier
+  - Tenant ID: The value of `TENANT_ID` you recorded earlier
+  - Certificate Thumbprint: The value of `CERT_THUMBPRINT` you recorded earlier
+  - Certificate: The full contents of the `key.pem` file you generated earlier (open the file in a text editor and copy-paste the contents into this field)
+- Click "Test Connection"
+  - If a message other than "Successfully Connected" appears, please contact support@crosslead.com
+- Click "Save"
+- Select optional data fields to retrieve from Office 365 during calendar synchronization 
+  - Check the box next to each additional field and click save to include that field.  Doing so will result in the downloading of that data field.
+  - Uncheck the box next to each field to prevent that part of the email message data from being downloaded.
