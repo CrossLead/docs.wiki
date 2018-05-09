@@ -57,7 +57,7 @@ PS C:\tmp> echo $keyid
 - Click "All services" in the left nav
 - Click "Azure Active Directory" in the flyout menu
 - Click "Properties" under the "Manage" section
-- Record the long identifier listed under "Directory ID" in the example above). We will refer to this value as `TENANT_ID` in a step below
+- Record the long identifier listed under "Directory ID". We will refer to this value as `TENANT_ID` in a step below
   - Example reference value: `1df75e2f-cc92-4387-b13e-3b768e05501a`
 - Click "App Registrations" under the "Manage" section
 - Click "+ New application registration"
