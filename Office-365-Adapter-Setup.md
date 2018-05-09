@@ -1,8 +1,8 @@
 ## Description
-CrossLead offers adapters with various 3rd party vendors such as Microsoft Office 365. Please perform the following steps to configure your integration.
+CrossLead offers integrations with various 3rd party vendors such as Microsoft Office 365. Please perform the following steps to configure your integration.
 
 ## Prerequisites
-- Be a domain administrator / Office 365 admin for an Office 365 business account with Azure AD
+- Be a domain administrator / admin for an Office 365 business account with Azure AD
 - An application for generating an SSL certificate, such as [OpenSSL](https://www.openssl.org/)
 
 ## 1. Generate a self-signed certificate
