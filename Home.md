@@ -9,3 +9,4 @@ Welcome to the CrossLead Platform technical documentation wiki!
 
 # Adapters
 - [G Suite Adapter Setup](Google-G-Suite-Adapter-Setup): includes both Gmail and Google Calendar
+- [Office 365 Adapter Setup](Office-365-Adapter-Setup)
