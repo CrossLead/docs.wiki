@@ -14,7 +14,14 @@ openssl req -x509 -newkey rsa:2048 -keyout key.pem -nodes -out cert.pem -days 36
   - Notes on arguments:
     - `-newkey rsa:2048`: Office 365 requires RSA256 encryption and a 2048 bit certificate
     - `-days 3650`: Number of days the certificate should be valid. When the certificate expires, you must generate a new certificate as well as update your integration's application manifest (see the [Create an Office 365 application](#2-create-an-office-365-application) section below)
-    - `-keyout key.pem`: The command will output a private key file to this path. Note the path for use in later steps.
+    - `-keyout key.pem`: The command will output a private key file to this path. Note the path for use in later steps. The contents of this file should look similar to the following:
+```
+-----BEGIN RSA PRIVATE KEY-----
+MIICXAIBAAKBgQCD3ySCI5J53hJy9ZRH8Yy5XYLBjqUeL1n3dy9JsCStKmGH5POK
+2A2DyFvGR80+WBjcwy7R6wHNslUVorE7TMGHQJMLJLETEqaCQKym7qsnVYGGQ1KM
+...
+-----END RSA PRIVATE KEY-----
+```
     - `-out cert.pem`: The command will output a public certificate to this path. Note the path for use in later steps.
   - `openssl` will prompt your with a series of questions about the certificate. You may fill in these details as you wish, but here are some sample values you can also use:
 ```bash
