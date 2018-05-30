@@ -1,18 +1,18 @@
 
 # Plans
 
-Plans are grouped into _Components_, _Tasks_, and _Events_.
+Plans are grouped into _Projects_, _Tasks_, and _Events_.
 
-## Components
-* `planType: undefined`
+## Projects
+* `planType: 'PROJECT'`
 
-Components are identified by having an empty `planType`.  Components represent higher-level plans -- things like projects, strategies, initiatives, and so on.
+Tasks are identified by having their `planType` set to `PROJECT`.  Projects represent higher-level plans -- things like projects, strategies, initiatives, and so on.
 
 
 ## Tasks
-* `planType: 'TASKS', taskType: 'TASK'`
+* `planType: 'TASK'`
 
-Tasks are identified by having their `planType` set to `TASK` and their `taskType` set to `TASK`.  Tasks can be thought of as the "details" of a component, or as the work needed to implement a component.  All tasks are in support of a component.
+Tasks are identified by having their `planType` set to `TASK`.  Tasks can be thought of as the "details" of a component, or as the work needed to implement a component.  All tasks are in support of a component.
 
 The people involved on a task are stored in the `assignments` property.  All users should be marked as a `participant` unless they are the overall task owner.
 
