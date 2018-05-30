@@ -4,3 +4,7 @@
 
 Teams and [Tasks](https://github.com/CrossLead/docs/wiki/Plans#tasks):
 - `planLayerId` is deprecated due to change in meaning of layers. Formerly, entities were only associated with a single layer. Now, entities can be associated with several layers (many-to-many relationship) and must be associated in the UI. Setting `planLayerId` via API will result in a no-op, meaning that entities created via API will _not_ be created with a layer.
+
+# May 30, 2018
+
+[Projects and Tasks](https://github.com/CrossLead/docs/wiki/Plans#tasks):
