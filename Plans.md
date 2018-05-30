@@ -12,7 +12,7 @@ Tasks are identified by having their `planType` set to `PROJECT`.  Projects repr
 ## Tasks
 * `planType: 'TASK'`
 
-Tasks are identified by having their `planType` set to `TASK`.  Tasks can be thought of as the "details" of a component, or as the work needed to implement a component.  All tasks are in support of a component.
+Tasks are identified by having their `planType` set to `TASK`.  Tasks can be thought of as the "details" of a project, or as the work needed to implement a project.  All tasks are in support of a project.
 
 The people involved on a task are stored in the `assignments` property.  All users should be marked as a `participant` unless they are the overall task owner.
 
