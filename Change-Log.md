@@ -7,4 +7,7 @@ Teams and [Tasks](https://github.com/CrossLead/docs/wiki/Plans#tasks):
 
 # May 30, 2018
 
-[Projects and Tasks](https://github.com/CrossLead/docs/wiki/Plans#tasks):
+[Plans](https://github.com/CrossLead/docs/wiki/Plans):
+"Components" have been renamed to "Projects".
+
+- `taskType` is no longer necessary and `planType` has been simplified to be `PROJECT`, `TASK`, or `EVENT`.
