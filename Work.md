@@ -25,5 +25,5 @@ Please see the [Streaming Calendar Events API](Calendar-Events) endpoint documen
 
 ## Historical Note
 
-Work used to be called Plan since Projects, Events, and Tasks are all types of plans.  However, we now also have a [Plan](Plan) collection which is a collection of plan-like items which are now called Work.
+Work used to be called Plan since Projects, Events, and Tasks are all types of plans.  However, we now also have a [Plan](Plans) collection which is a collection of plan-like items which are now called Work.
 
