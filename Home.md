@@ -3,8 +3,8 @@ Welcome to the CrossLead Platform technical documentation wiki!
 # API
 - [API Setup and Authentication](API-Setup-and-Authentication)
 - [API Technical Reference](https://platform.crosslead.com/v1/)
-- [Plans](Plans)
 - [Calendar Events](Calendar-Events)
+- [Work](Work)
 - [Changelog](Change-Log) _(last updated May 30 2018)_
 
 # Adapters
