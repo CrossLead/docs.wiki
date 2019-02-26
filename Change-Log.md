@@ -1,3 +1,13 @@
+# February 25, 2019
+New V2 API:
+- Due to the breaking changes described below, we have sunsetted the previous V1 version of the API
+- Please use the new V2 endpoint in the format of `https://{yourdomain}.crosslead.com/v2`, e.g. https://platform.crosslead.com/v2
+  - Technical documentation also available in above link
+
+[Work](https://github.com/CrossLead/docs/wiki/Work):
+- The previous [Plans endpoint](https://github.com/CrossLead/docs/wiki/Plans) was renamed to [Work](https://github.com/CrossLead/docs/wiki/Work) to better reflect individual units of work (e.g. projects, tasks, and events)
+- Plans were re-envisioned to reflect a collection of Work items. To that end, there is a new Plans (plural "s") endpoint
+
 # January 29, 2018
 [Tasks](https://github.com/CrossLead/docs/wiki/Plans#tasks):
 - `teamId` became `teamIds` to support multiple teams per task. This change is backwards compatible such that sending a single `teamId` will set `teamIds` to an array consisting of the single `teamId` value.
