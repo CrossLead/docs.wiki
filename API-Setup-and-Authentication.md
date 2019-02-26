@@ -84,16 +84,16 @@ Authorization: Bearer <ACCESS_TOKEN>
 
 For example, you can issue the following request to our test endpoint to confirm connectivity:
 ```
-GET /v1/test HTTP/1.1
+GET /v2/test HTTP/1.1
 Host: platform.crosslead.com
 Authorization: Bearer <ACCESS_TOKEN>
 Cache-Control: no-cache
 ```
 
-Note that the base URL for all endpoints is `<your CrossLead Platform URL>/v1/`, e.g. `https://platform.crosslead.com/v1/` in the above example. 
+Note that the base URL for all endpoints is `<your CrossLead Platform URL>/v2/`, e.g. `https://platform.crosslead.com/v2/` in the above example. 
 
 ## API Documentation
-You can view full API documentation by opening the API base URL (e.g. https://platform.crosslead.com/v1/) directly in your browser, as well as try out the API using our test browser client.
+You can view full API documentation by opening the API base URL (e.g. https://platform.crosslead.com/v2/) directly in your browser, as well as try out the API using our test browser client.
 
 ## Client SDKs
 _Coming soon_
