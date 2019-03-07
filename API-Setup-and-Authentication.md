@@ -5,10 +5,7 @@ Getting started with the CrossLead API consists of the following steps:
 3. [Call API Methods](#call-api-methods)
 
 # Create a CrossLead App
-While logged into CrossLead Platform, go to `https://{your-deployment}.crosslead.com/applications`. If you **don't** see this option, ask your administrator or contact support@crosslead.com to grant you the following permissions on your organization:
-> Feature: `Admin Applications`
-
-> Permission: `Edit Application Client`
+While logged into CrossLead Platform, go to `https://{your-deployment}.crosslead.com/applications`. If you **don't** see this option, ask your administrator or contact support@crosslead.com to grant you the `API User` permission on your account.
 
 You should see a page like the following screenshot:
 
